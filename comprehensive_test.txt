@@ -1,0 +1,48 @@
+hello
+hello!
+hi there
+good morning
+good afternoon
+good evening
+who are you
+what are you
+your name
+what is your name
+what can you do
+your features
+how can you help me
+how are you
+are you okay
+time
+what time is it
+current time
+tell me the time
+date
+today's date
+what is the date
+what day is it
+weekday
+joke
+tell me a joke
+make me laugh
+funny joke
+motivate me
+give me motivation
+motivational quote
+python
+what is python
+learn python
+python language
+ai
+what is ai
+artificial intelligence
+what is artificial intelligence
+thanks
+thank you
+thx
+appreciate it
+help
+unknown command test
+bye
+goodbye
+see you

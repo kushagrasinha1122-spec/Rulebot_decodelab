@@ -1,0 +1,11 @@
+hi
+what can you do
+joke
+date
+time
+weekday
+what is python
+quote
+help
+thanks
+bye
